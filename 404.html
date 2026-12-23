@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subdomain ini tidak terpakai — Kojo Onigiri</title>
+<style>
+  :root{color-scheme:light}
+  body{margin:0;font:15px/1.7 system-ui,-apple-system,sans-serif;background:#FAFAFA;
+       color:#374151;display:grid;place-items:center;min-height:100vh;padding:28px}
+  .box{max-width:36rem;width:100%;background:#fff;border:1px solid #E5E7EB;border-radius:18px;
+       padding:34px 30px;box-shadow:0 16px 40px -18px rgba(0,0,0,.18)}
+  .tag{display:inline-block;background:#FEF2F2;color:#DC2626;border:1px solid #FEE2E2;
+       font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;
+       padding:5px 11px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:1.35rem;line-height:1.35;margin:0 0 14px;color:#111827;letter-spacing:-.01em}
+  p{margin:0 0 12px;font-size:.92rem}
+  code{background:#F3F4F6;border:1px solid #E5E7EB;border-radius:5px;padding:1px 5px;
+       font-size:.82em;color:#B91C1C;word-break:break-all}
+  .kv{margin:22px 0;border:1px solid #E5E7EB;border-radius:12px;overflow:hidden;font-size:.8rem}
+  .kv div{display:flex;gap:12px;padding:9px 14px;border-bottom:1px solid #F3F4F6}
+  .kv div:last-child{border:0}
+  .kv span:first-child{flex:0 0 7.5rem;color:#9CA3AF;font-weight:600}
+  .kv span:last-child{color:#374151;word-break:break-all}
+  .kv .sig{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:800;
+           color:#111827;letter-spacing:.04em}
+  h2{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:#9CA3AF;
+     margin:26px 0 10px}
+  ol{margin:0 0 0 1.1rem;padding:0;font-size:.85rem;color:#4B5563}
+  li{margin-bottom:6px}
+  .foot{margin-top:26px;padding-top:16px;border-top:1px solid #F3F4F6;
+        font-size:.74rem;color:#9CA3AF;line-height:1.7}
+  a{color:#DC2626}
+</style>
+</head>
+<body>
+<div class="box">
+  <span class="tag">Subdomain Takeover — Proof of Concept</span>
+  <h1>Subdomain ini tidak terpakai</h1>
+  <p><code>blog.kojoonigiri.biz.id</code> mengarah ke GitHub Pages, tapi tidak ada Pages site yang aktif di baliknya. Karena itu Host ini bisa diklaim siapa saja, dan sekarang diisi halaman penanda ini.</p>
+
+  <div class="kv">
+    <div><span>Record</span><span>CNAME &rarr; kojoonigiri.github.io</span></div>
+    <div><span>Status</span><span>HTTP 404, "There isn't a GitHub Pages site here"</span></div>
+    <div><span>Verifikasi TXT</span><span>tidak ada (_github-pages-challenge-kojoonigiri)</span></div>
+    <div><span>Diklaim</span><span>[DD Month YYYY]</span></div>
+    <div><span>Oleh</span><span class="sig">TEAM.404</span></div>
+  </div>
+
+  <h2>Cara mengambil kembali</h2>
+  <ol>
+    <li>Aktifkan GitHub Pages di repo <code>kojoonigiri/blogs</code></li>
+    <li>Pasang custom domain <code>blog.kojoonigiri.biz.id</code> di repo tersebut</li>
+    <li>Tambahkan TXT <code>_github-pages-challenge-kojoonigiri</code> agar domain terverifikasi ke akun kalian</li>
+    <li>Aktifkan Enforce HTTPS</li>
+  </ol>
+
+  <p style="margin-top:14px">Atau, kalau subdomain ini memang tidak dipakai: hapus saja record CNAME-nya.</p>
+
+  <div class="foot">
+    Halaman ini bukan bagian resmi Kojo Onigiri. Tidak ada data pengunjung yang dikumpulkan.<br>
+    <b>TEAM.404</b> &middot; blog asli: <a href="https://kojoonigiri.biz.id/blogs/">kojoonigiri.biz.id/blogs</a>
+  </div>
+</div>
+</body>
+</html><!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subdomain ini tidak terpakai — Kojo Onigiri</title>
+<style>
+  :root{color-scheme:light}
+  body{margin:0;font:15px/1.7 system-ui,-apple-system,sans-serif;background:#FAFAFA;
+       color:#374151;display:grid;place-items:center;min-height:100vh;padding:28px}
+  .box{max-width:36rem;width:100%;background:#fff;border:1px solid #E5E7EB;border-radius:18px;
+       padding:34px 30px;box-shadow:0 16px 40px -18px rgba(0,0,0,.18)}
+  .tag{display:inline-block;background:#FEF2F2;color:#DC2626;border:1px solid #FEE2E2;
+       font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;
+       padding:5px 11px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:1.35rem;line-height:1.35;margin:0 0 14px;color:#111827;letter-spacing:-.01em}
+  p{margin:0 0 12px;font-size:.92rem}
+  code{background:#F3F4F6;border:1px solid #E5E7EB;border-radius:5px;padding:1px 5px;
+       font-size:.82em;color:#B91C1C;word-break:break-all}
+  .kv{margin:22px 0;border:1px solid #E5E7EB;border-radius:12px;overflow:hidden;font-size:.8rem}
+  .kv div{display:flex;gap:12px;padding:9px 14px;border-bottom:1px solid #F3F4F6}
+  .kv div:last-child{border:0}
+  .kv span:first-child{flex:0 0 7.5rem;color:#9CA3AF;font-weight:600}
+  .kv span:last-child{color:#374151;word-break:break-all}
+  .kv .sig{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:800;
+           color:#111827;letter-spacing:.04em}
+  h2{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:#9CA3AF;
+     margin:26px 0 10px}
+  ol{margin:0 0 0 1.1rem;padding:0;font-size:.85rem;color:#4B5563}
+  li{margin-bottom:6px}
+  .foot{margin-top:26px;padding-top:16px;border-top:1px solid #F3F4F6;
+        font-size:.74rem;color:#9CA3AF;line-height:1.7}
+  a{color:#DC2626}
+</style>
+</head>
+<body>
+<div class="box">
+  <span class="tag">Subdomain Takeover — Proof of Concept</span>
+  <h1>Subdomain ini tidak terpakai</h1>
+  <p><code>blog.kojoonigiri.biz.id</code> mengarah ke GitHub Pages, tapi tidak ada Pages site yang aktif di baliknya. Karena itu Host ini bisa diklaim siapa saja, dan sekarang diisi halaman penanda ini.</p>
+
+  <div class="kv">
+    <div><span>Record</span><span>CNAME &rarr; kojoonigiri.github.io</span></div>
+    <div><span>Status</span><span>HTTP 404, "There isn't a GitHub Pages site here"</span></div>
+    <div><span>Verifikasi TXT</span><span>tidak ada (_github-pages-challenge-kojoonigiri)</span></div>
+    <div><span>Diklaim</span><span>[xx 12 2026]</span></div>
+    <div><span>Oleh</span><span class="sig">TEAM.404</span></div>
+  </div>
+
+  <h2>Cara mengambil kembali</h2>
+  <ol>
+    <li>Aktifkan GitHub Pages di repo <code>kojoonigiri/blogs</code></li>
+    <li>Pasang custom domain <code>blog.kojoonigiri.biz.id</code> di repo tersebut</li>
+    <li>Tambahkan TXT <code>_github-pages-challenge-kojoonigiri</code> agar domain terverifikasi ke akun kalian</li>
+    <li>Aktifkan Enforce HTTPS</li>
+  </ol>
+
+  <p style="margin-top:14px">Atau, kalau subdomain ini memang tidak dipakai: hapus saja record CNAME-nya.</p>
+
+  <div class="foot">
+    Halaman ini bukan bagian resmi Kojo Onigiri. Tidak ada data pengunjung yang dikumpulkan.<br>
+    <b>TEAM.404</b> &middot; blog asli: <a href="https://kojoonigiri.biz.id/blogs/">kojoonigiri.biz.id/blogs</a>
+  </div>
+</div>
+</body>
+</html>
